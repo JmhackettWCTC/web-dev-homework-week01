@@ -18,3 +18,4 @@ addCourse(courses, newCourse) — returns a new array with the course appended. 
 function courseLine(course) { return `${course.code}: ${course.title} (${course.credits} credits)`; }
 function isFull(course) { return course.enrolled === course.cap; }
 function openCourses(courses) { return courses.filter(c => !isFull(c)); }
+function courseTitles(courses) { return courses.map(c => c.title); }
