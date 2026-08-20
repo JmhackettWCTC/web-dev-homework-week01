@@ -19,3 +19,4 @@ function courseLine(course) { return `${course.code}: ${course.title} (${course.
 function isFull(course) { return course.enrolled === course.cap; }
 function openCourses(courses) { return courses.filter(c => !isFull(c)); }
 function courseTitles(courses) { return courses.map(c => c.title); }
+function openCourseLines(courses) { return openCourses(courses).map(courseLine); }
