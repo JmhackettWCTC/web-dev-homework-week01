@@ -21,3 +21,4 @@ function openCourses(courses) { return courses.filter(c => !isFull(c)); }
 function courseTitles(courses) { return courses.map(c => c.title); }
 function openCourseLines(courses) { return openCourses(courses).map(courseLine); }
 function findCourse(courses, code) { return courses.find(c => c.code === code); }
+function addCourse(courses, newCourse) { return [...courses, newCourse]; }
