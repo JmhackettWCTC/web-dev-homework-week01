@@ -4,3 +4,15 @@
     { code: "DAT200", title: "SQL Fundamentals", credits: 3, enrolled: 12, cap: 25 },
     { code: "PRG115", title: "Intro to C#", credits: 4, enrolled: 28, cap: 30 },
 ];
+
+
+/*
+courseLine(course) — returns "WEB250: .NET Web Dev (4 credits)" for the given course. Use destructuring + a template literal.
+isFull(course) — returns true if enrolled equals cap (remember ===).
+openCourses(courses) — returns a new array of the course objects that are not full.
+courseTitles(courses) — returns an array of just the titles.
+openCourseLines(courses) — returns an array of courseLine-formatted strings for open courses only. Don't start from scratch: openCourses and courseLine already do the heavy lifting — chain them together with map. This one can be a single short line.
+findCourse(courses, code) — returns the course object with the given code, or undefined.
+addCourse(courses, newCourse) — returns a new array with the course appended. No .push() — this is spread. A course to test with: */
+
+function courseLine(course) { return `${course.code}: ${course.title} (${course.credits} credits)`; }
