@@ -16,3 +16,4 @@ findCourse(courses, code) — returns the course object with the given code, or 
 addCourse(courses, newCourse) — returns a new array with the course appended. No .push() — this is spread. A course to test with: */
 
 function courseLine(course) { return `${course.code}: ${course.title} (${course.credits} credits)`; }
+function isFull(course) { return course.enrolled === course.cap; }
